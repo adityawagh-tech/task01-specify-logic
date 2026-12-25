@@ -94,5 +94,3 @@ Optional waveform image (needs Python and Matplotlib): `python tools/plot_wavefo
 - No synchronizers for asynchronous inputs.
 - The CSV reader handles simple comma-separated files (no quoted fields) and `case_id` up to 8 characters.
 
-## 10. AI assistance
-The code and documentation were prepared with help from an AI assistant (Claude).
