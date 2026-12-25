@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,y=1 for case T08,y=1,PASS,sim_log.txt line T08
+T02,Missing or empty input,row rejected,row rejected: input_a is empty,PASS,sim_log.txt line S01
+T03,Constraint violation,row rejected,row rejected: input_b is not 0 or 1,PASS,sim_log.txt line S02
+T04,Synchronous reset (added case),y=1 before edge and 0 after,y=1 before edge and 0 after,PASS,sim_log.txt clock/reset check

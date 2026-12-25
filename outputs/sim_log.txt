@@ -1,0 +1,25 @@
+VCD info: dumpfile outputs/dump.vcd opened for output.
+--- Practice data ---
+T01  reset=0 enable=0 a=0 b=0 | expected=0 observed=0 | PASS
+T02  reset=0 enable=0 a=0 b=1 | expected=0 observed=0 | PASS
+T03  reset=0 enable=0 a=1 b=0 | expected=0 observed=0 | PASS
+T04  reset=0 enable=0 a=1 b=1 | expected=0 observed=0 | PASS
+T05  reset=0 enable=1 a=0 b=0 | expected=0 observed=0 | PASS
+T06  reset=0 enable=1 a=0 b=1 | expected=0 observed=0 | PASS
+T07  reset=0 enable=1 a=1 b=0 | expected=0 observed=0 | PASS
+T08  reset=0 enable=1 a=1 b=1 | expected=1 observed=1 | PASS
+T09  reset=1 enable=0 a=0 b=0 | expected=0 observed=0 | PASS
+T10  reset=1 enable=0 a=0 b=1 | expected=0 observed=0 | PASS
+T11  reset=1 enable=0 a=1 b=0 | expected=0 observed=0 | PASS
+T12  reset=1 enable=0 a=1 b=1 | expected=0 observed=0 | PASS
+T13  reset=1 enable=1 a=0 b=0 | expected=0 observed=0 | PASS
+T14  reset=1 enable=1 a=0 b=1 | expected=0 observed=0 | PASS
+T15  reset=1 enable=1 a=1 b=0 | expected=0 observed=0 | PASS
+T16  reset=1 enable=1 a=1 b=1 | expected=0 observed=0 | PASS
+--- Synthetic invalid rows ---
+S01  REJECTED: input_a is empty
+S02  REJECTED: input_b is not 0 or 1
+--- Clock/reset check ---
+reset=1, before the rising edge: y=1 (expected 1)
+reset=1, after the rising edge:  y=0 (expected 0)
+SUMMARY: 16 valid rows checked, 16 passed, 0 failed, 2 rejected
